@@ -1,0 +1,6 @@
+{
+  "name": "SignBridge",
+  "description": "Interactive bidirectional sign language translation studio converting text and speech to sign language video and sign language video to text and speech.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
